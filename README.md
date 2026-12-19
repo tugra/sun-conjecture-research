@@ -21,3 +21,7 @@ Research directed by Tuğra Tengilimoğlu, independent researcher. OpenAI ChatGP
 The investigation ended on 19 December 2026 without a general proof or counterexample. The formal modules were previously checked in local runs; no fresh Lean build was performed for this public export. Analytic arguments outside those modules and experimental coverage claims require further review.
 
 Original repository material is released under the MIT license; external dependencies retain their own licenses.
+
+## Supplementary research drafts
+
+[Research drafts](research/drafts/) preserve selected analytic arguments, including real exponents, CRT obstructions, two-prime certificates and cyclotomic rank methods. They are AI-generated working notes, not independently verified results. Some operational lines were removed. Additional experiment scripts accompany them. This is a curated archive, not a complete export of the original working repository.
